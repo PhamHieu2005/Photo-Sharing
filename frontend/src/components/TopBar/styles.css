@@ -1,0 +1,41 @@
+.topbar-appBar {
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  background: var(--brand);
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 6px 16px rgba(24, 119, 242, 0.25);
+}
+
+.topbar-appBar .MuiToolbar-root { width: 100%; max-width: 1200px; position: relative; }
+.topbar-appBar .MuiTypography-root { color: #fff; font-weight: 800; letter-spacing: 0.2px; }
+
+.topbar-title {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  color: #fff;
+}
+
+.topbar-context {
+  opacity: 0.95;
+  color: rgba(255,255,255,0.9);
+  white-space: nowrap;
+  padding-right: 1rem;
+  border-right: 1px solid rgba(255,255,255,0.35);
+}
+
+.topbar-actions .MuiButton-root {
+  text-transform: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+  color: #fff;
+}
+
+.topbar-actions .MuiButton-containedPrimary {
+  background: linear-gradient(90deg, #1b74e4, #1666d6);
+  box-shadow: 0 8px 18px rgba(24, 119, 242, 0.35);
+}
+
+.topbar-actions .MuiButton-containedPrimary:hover {
+  background: linear-gradient(90deg, #1666d6, #135ac2);
+}
